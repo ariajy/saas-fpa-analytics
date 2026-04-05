@@ -1,0 +1,4 @@
+"product_id","plan_name","price_per_month","price_per_user","billing_cycle"
+"1","Starter","49","5","Monthly"
+"2","Growth","199","10","Monthly"
+"3","Enterprise","999","18","Annual"
